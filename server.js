@@ -40,7 +40,7 @@ let isConnected = false;
 async function connectDB() {
   if (isConnected) return;
 
-  try {
+  try { 
     await mongoose.connect(MONGO_URI);
     isConnected = true;
     console.log('✅ Connected to MongoDB');

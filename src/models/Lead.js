@@ -23,7 +23,7 @@ const LeadSchema = new mongoose.Schema(
     email: { type: String, trim: true },
     phone: { type: String, required: true, trim: true },
     message: { type: String, trim: true },
-    source: { type: String, default: 'linkedin-landing' },
+    source: { type: String, required: true, trim: true },
     assignedTo: { type: String, trim: true },
     status: {
       type: String,
